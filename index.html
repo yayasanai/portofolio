@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frame 81 - Kusen UPVC Berkualitas</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Frame 81</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#products" class="nav-link">Produk</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <h1>Kusen UPVC Berkualitas Tinggi</h1>
+            <p>Solusi terbaik untuk jendela dan pintu rumah modern Anda. Tahan lama, efisien energi, dan estetik.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Lihat Produk</a>
+                <a href="#contact" class="btn btn-outline">Hubungi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Produk Kami</h2>
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="window">Jendela</button>
+                <button class="filter-btn" data-filter="door">Pintu</button>
+                <button class="filter-btn" data-filter="sliding">Sliding</button>
+            </div>
+            
+            <!-- Loading indicator -->
+            <div class="loading" id="loading">Loading products...</div>
+            
+            <!-- Products Grid -->
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded dynamically from Supabase -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Tentang Frame 81</h2>
+                    <p>Dengan pengalaman lebih dari 10 tahun di industri kusen UPVC, kami berkomitmen memberikan produk berkualitas tinggi dengan teknologi terdepan.</p>
+                    <ul class="about-features">
+                        <li>✓ Bahan UPVC premium imported</li>
+                        <li>✓ Garansi hingga 15 tahun</li>
+                        <li>✓ Tim pemasangan berpengalaman</li>
+                        <li>✓ After-sales service terbaik</li>
+                    </ul>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Proyek Selesai</p>
+                    </div>
+                    <div class="stat">
+                        <h3>10+</h3>
+                        <p>Tahun Pengalaman</p>
+                    </div>
+                    <div class="stat">
+                        <h3>15</h3>
+                        <p>Tahun Garansi</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Alamat</h3>
+                        <p>Jl. Makrik 2 No 299 Mustika Sari, Mustika Jaya
+                            <br>Bekasi, Jawa Barat 17530</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Telepon</h3>
+                        <p>(021) 8888-9999</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p>framedelapansatu@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Jam Operasional</h3>
+                        <p>Senin - Sabtu: 08:00 - 17:00<br>Minggu: 09:00 - 15:00</p>
+                    </div>
+                </div>
+                <div class="sales-team">
+                    <h3>Tim Sales</h3>
+                    <div class="sales-contacts" id="sales-contacts">
+                        <!-- Sales contacts will be loaded dynamically -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Frame 81</h3>
+                    <p>Kusen UPVC berkualitas untuk rumah modern Anda.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Produk</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Ikuti Kami</h3>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Frame 81. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div class="modal" id="product-modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <img id="modal-image" src="" alt="">
+                <div class="modal-info">
+                    <h3 id="modal-title"></h3>
+                    <p id="modal-description"></p>
+                    <div class="modal-actions">
+                        <button class="btn btn-primary" onclick="contactSales()">Hubungi Sales</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/@supabase/supabase-js"></script>
+    <script src="function.js"></script>
+</body>
+</html>
